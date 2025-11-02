@@ -1,0 +1,8 @@
+<resources>
+    <!-- Tema aplikasi berbasis Material3 -->
+    <style name="Theme.VestTheCroze" parent="Theme.Material3.DayNight">
+        <!-- Tidak pakai windowActionBar/windowNoTitle -->
+        <!-- (Opsional) transparan status bar -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+    </style>
+</resources>
